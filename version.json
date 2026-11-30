@@ -1,10 +1,12 @@
 {
-  "sizeBytes": 68545854,
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.16/AIK_Yazilim_DersDagitim_Setup_2.0.16.exe",
-  "notes": [
-    "Okul profilinde kayıtlı müdür yardımcıları ders karşılama planında görevlendirilmez."
-  ],
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "sha256": "52599D952757B394D9C7B23422EB7BE1C8BB8F5CA6833C3E46091F282CAE502C",
-  "version": "2.0.16"
+  "sizeBytes": 68564329,
+  "sha256": "B51D6FC59AA468DBC53DD13ECDBAD61A52D81F62A62B415760A86026BC743598",
+  "version": "2.0.17",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/untagged-e213391a83947923ce45/AIK_Yazilim_DersDagitim_Setup_2.0.17.exe",
+  "notes": [
+    "Ders karşılamada idareci görevlendirmesi engellendi.",
+    "Öğretmen adı değişiklikleri bağlı kayıtlara yansıtılır.",
+    "Nöbet çizelgesinde yarım gün görevlerinin görünümü düzeltildi."
+  ]
 }
