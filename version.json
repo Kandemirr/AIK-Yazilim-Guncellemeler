@@ -1,10 +1,10 @@
 {
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.18/AIK_Yazilim_DersDagitim_Setup_2.0.18.exe",
-  "version": "2.0.18",
+  "sizeBytes": 68553960,
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.19/AIK_Yazilim_DersDagitim_Setup_2.0.19.exe",
+  "product": "AİK Yazılım Ders Dağıtım Programı",
+  "version": "2.0.19",
   "notes": [
-    "Öğretmen boş günleri ve kapalı slotlar program oluşturulurken korunur."
+    "Sabit ders kilidi sınıf ve öğretmen görünümlerinden kaldırılabilir."
   ],
-  "sizeBytes": 68547898,
-  "sha256": "11514C991459A5015C61F8D7158CB48BBB2BC22F4597D8D74EFF5DD7EC13B035",
-  "product": "AİK Yazılım Ders Dağıtım Programı"
+  "sha256": "3A698EA9B8800058116988EDA97EBD9D9C6DB1B4076F367B459425BC3F63851C"
 }
