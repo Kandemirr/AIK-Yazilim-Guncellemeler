@@ -1,12 +1,10 @@
 {
-  "product": "AİK Yazılım Ders Dağıtım Programı",
-  "sizeBytes": 68564329,
-  "sha256": "B51D6FC59AA468DBC53DD13ECDBAD61A52D81F62A62B415760A86026BC743598",
-  "version": "2.0.17",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.17/AIK_Yazilim_DersDagitim_Setup_2.0.17.exe",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.18/AIK_Yazilim_DersDagitim_Setup_2.0.18.exe",
+  "version": "2.0.18",
   "notes": [
-    "Ders karşılamada idareci görevlendirmesi engellendi.",
-    "Öğretmen adı değişiklikleri bağlı kayıtlara yansıtılır.",
-    "Nöbet çizelgesinde yarım gün görevlerinin görünümü düzeltildi."
-  ]
+    "Öğretmen boş günleri ve kapalı slotlar program oluşturulurken korunur."
+  ],
+  "sizeBytes": 68547898,
+  "sha256": "11514C991459A5015C61F8D7158CB48BBB2BC22F4597D8D74EFF5DD7EC13B035",
+  "product": "AİK Yazılım Ders Dağıtım Programı"
 }
