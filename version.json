@@ -1,10 +1,12 @@
 {
-  "sizeBytes": 68553960,
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.19/AIK_Yazilim_DersDagitim_Setup_2.0.19.exe",
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.19",
+  "version": "2.0.20",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.20/AIK_Yazilim_DersDagitim_Setup_2.0.20.exe",
+  "sha256": "94616B04CA1A6DCBCEAD5121D924B95D26EADD99815308D8FA2AE4E7843F9496",
+  "sizeBytes": 68562784,
   "notes": [
-    "Sabit ders kilidi sınıf ve öğretmen görünümlerinden kaldırılabilir."
-  ],
-  "sha256": "3A698EA9B8800058116988EDA97EBD9D9C6DB1B4076F367B459425BC3F63851C"
+    "Yeni imzalı lisans sistemi: lisans ekranı tireli makine kimliği gösterir ve AIK2 anahtarlarını kabul eder.",
+    "E-Kontrol ve Dijital Pano ile ortak lisans deposu; paket anahtarı tüm AİK programlarını açar.",
+    "Daha önce alınmış eski anahtarlar geçerli olmaya devam eder."
+  ]
 }
