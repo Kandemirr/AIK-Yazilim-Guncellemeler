@@ -1,11 +1,11 @@
 {
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.21",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.21/AIK_Yazilim_DersDagitim_Setup_2.0.21.exe",
-  "sha256": "682F1F9098E14EF10DF2EFD806595D1E058D7AB7356997A75CA8C84BE499F4B1",
-  "sizeBytes": 68563857,
+  "version": "2.0.22",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.22/AIK_Yazilim_DersDagitim_Setup_2.0.22.exe",
+  "sha256": "9EE62D11A4B39A17CBE10CBF9547BFC9ED15C9DD5285CE56BE634C90917340A2",
+  "sizeBytes": 68553700,
   "notes": [
-    "Lisans penceresinde \"Lisansı Etkinleştir\" düğmesi artık her ekranda görünür; küçük ekranlarda üst bölüm kaydırılır.",
-    "Lisans anahtarı yapıştırıldıktan sonra Enter tuşuyla da etkinleştirilebilir."
+    "Excel'den öğretmen aktarımında I ve İ şubeleri (C/Ç, O/Ö gibi benzer harfler de) artık karışmaz; her ders kendi şubesine yazılır.",
+    "Excel'de yazan şube programda yoksa ders başka şubeye yazılmaz, \"Sınıf bulunamadı\" uyarısı gösterilir."
   ]
 }
