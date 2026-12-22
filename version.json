@@ -1,11 +1,13 @@
 {
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.22",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.22/AIK_Yazilim_DersDagitim_Setup_2.0.22.exe",
-  "sha256": "9EE62D11A4B39A17CBE10CBF9547BFC9ED15C9DD5285CE56BE634C90917340A2",
-  "sizeBytes": 68553700,
+  "version": "2.0.23",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.23/AIK_Yazilim_DersDagitim_Setup_2.0.23.exe",
+  "sha256": "CB0AF4EF6D29AB01E4710EB2D11FFE42DC51F368C4CF49B87DB42A981ABFFFCF",
+  "sizeBytes": 68584010,
   "notes": [
-    "Excel'den öğretmen aktarımında I ve İ şubeleri (C/Ç, O/Ö gibi benzer harfler de) artık karışmaz; her ders kendi şubesine yazılır.",
-    "Excel'de yazan şube programda yoksa ders başka şubeye yazılmaz, \"Sınıf bulunamadı\" uyarısı gösterilir."
+    "Karnı Yarık Azalt: öğretmenlerin ders arası boşluklarını gün gün gösterir ve dersleri aynı sınıf içinde yer değiştirerek azaltır. Bütün saatleri dolu programlarda da çalışır; kilitler, boş günler, sabit dersler ve bloklar korunur.",
+    "Öğretmen programında ve program özetinde toplam karnı yarık saati gösterilir.",
+    "Masal ve Destanlarımız 5, 6 ve 7. sınıflarda varsayılan 1 saat; Matematik ve Bilim Uygulamaları 5, 6 ve 7. sınıflarda gelir.",
+    "Yeni şube, aynı seviyede en son seçilen vardiyayla (sabahçı/öğlenci) eklenir."
   ]
 }
