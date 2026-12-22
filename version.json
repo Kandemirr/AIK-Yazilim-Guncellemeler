@@ -1,12 +1,11 @@
 {
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.20",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.20/AIK_Yazilim_DersDagitim_Setup_2.0.20.exe",
-  "sha256": "94616B04CA1A6DCBCEAD5121D924B95D26EADD99815308D8FA2AE4E7843F9496",
-  "sizeBytes": 68562784,
+  "version": "2.0.21",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.21/AIK_Yazilim_DersDagitim_Setup_2.0.21.exe",
+  "sha256": "682F1F9098E14EF10DF2EFD806595D1E058D7AB7356997A75CA8C84BE499F4B1",
+  "sizeBytes": 68563857,
   "notes": [
-    "Yeni imzalı lisans sistemi: lisans ekranı tireli makine kimliği gösterir ve AIK2 anahtarlarını kabul eder.",
-    "E-Kontrol ve Dijital Pano ile ortak lisans deposu; paket anahtarı tüm AİK programlarını açar.",
-    "Daha önce alınmış eski anahtarlar geçerli olmaya devam eder."
+    "Lisans penceresinde \"Lisansı Etkinleştir\" düğmesi artık her ekranda görünür; küçük ekranlarda üst bölüm kaydırılır.",
+    "Lisans anahtarı yapıştırıldıktan sonra Enter tuşuyla da etkinleştirilebilir."
   ]
 }
