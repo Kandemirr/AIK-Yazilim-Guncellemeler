@@ -1,13 +1,13 @@
 {
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.23",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.23/AIK_Yazilim_DersDagitim_Setup_2.0.23.exe",
-  "sha256": "CB0AF4EF6D29AB01E4710EB2D11FFE42DC51F368C4CF49B87DB42A981ABFFFCF",
-  "sizeBytes": 68584010,
+  "version": "2.0.24",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.24/AIK_Yazilim_DersDagitim_Setup_2.0.24.exe",
+  "sha256": "0DEA39286466A0AFB9D0D04A4A5DAF901AB571566AAE850A96A961A0211F7691",
+  "sizeBytes": 68588066,
   "notes": [
-    "Karnı Yarık Azalt: öğretmenlerin ders arası boşluklarını gün gün gösterir ve dersleri aynı sınıf içinde yer değiştirerek azaltır. Bütün saatleri dolu programlarda da çalışır; kilitler, boş günler, sabit dersler ve bloklar korunur.",
-    "Öğretmen programında ve program özetinde toplam karnı yarık saati gösterilir.",
-    "Masal ve Destanlarımız 5, 6 ve 7. sınıflarda varsayılan 1 saat; Matematik ve Bilim Uygulamaları 5, 6 ve 7. sınıflarda gelir.",
-    "Yeni şube, aynı seviyede en son seçilen vardiyayla (sabahçı/öğlenci) eklenir."
+    "Değişiklikleri Geri Al: Değişiklikleri İncele ve Karnı Yarık Azalt pencerelerinden, program son değişiklikten önceki hâline döndürülebilir. Geri alınan değişiklik yeniden uygulanabilir.",
+    "Karnı Yarık Azalt penceresi, Programa Uygula dendikten sonra açık kalır; sonuç görülüp geri alınabilir veya aramaya devam edilebilir.",
+    "Değişiklikleri İncele tablosunda uzun ders ve öğretmen adları kesilmeden görünür; satırlar yazıya göre yükselir.",
+    "Boşlukları daha önce azaltılmış programlarda arama iyileştirildi."
   ]
 }
