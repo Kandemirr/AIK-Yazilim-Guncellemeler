@@ -1,13 +1,17 @@
 {
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.25",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.25/AIK_Yazilim_DersDagitim_Setup_2.0.25.exe",
-  "sha256": "AD21BB283F24E1AB72C4F6379255462B5E21A0F2AD0B5687938545451B033EBF",
-  "sizeBytes": 68696507,
+  "version": "2.0.26",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.26/AIK_Yazilim_DersDagitim_Setup_2.0.26.exe",
+  "sha256": "E7E1CFCD0827BF50975F5EBB376D611C5542B1BEC59E94EF5AFFF458833468F5",
+  "sizeBytes": 69703322,
   "notes": [
-    "Kelebek Sınav: sol menüden açılan yeni pencere, aynı saatte sınava giren öğrencileri salonlara karışık dağıtır; yan yana ve ön arka oturanların farklı sınav çözmesini sağlar.",
-    "Öğrenciler e-Okul sınıf listelerinden (Excel) aktarılır; salon düzeni, A/B kitapçığı, ön sıra ve sabit salon seçenekleri vardır. Öğrencilerin yerleri elle değiştirilebilir.",
-    "Gözetmenler ders programına göre önerilir. Sınıf listeleri, oturma planları, yoklama listeleri, gözetmen çizelgesi ve soru kâğıdı sayıları PDF ve Excel olarak hazırlanır.",
-    "Öğrenci bilgileri yalnızca bu bilgisayarda tutulur, bulut yedeğine girmez."
+    "Kelebek Sınav: e-Okul'dan toplu alınan sınıf listesi PDF olarak doğrudan aktarılır; bütün sınıflar tek dosyadan okunur.",
+    "Toplu Excel listesinde yalnızca ilk sınıfın adı yazdığından öbür öğrenciler artık yanlış sınıfa yazılmaz; program eşleştirmeyi gösterip onay ister ya da PDF önerir. Listenin altındaki toplam satırının öğrenci sanılması düzeltildi.",
+    "Salonlar: + düğmesi seçili salonun düzeniyle sıradaki salonu ekler (Salon 1, Salon 2, Salon 3…).",
+    "Kelebek Sınav penceresi küçük ekranlarda ekrana sığar; kapatma, büyütme ve simge durumuna küçültme düğmeleri görünür.",
+    "AI asistanı, hiçbir yer değişikliğiyle yerleşemeyecek dersleri artık kanıtıyla açıklar ve çözüm yollarını söyler (tek saatlik ders darboğazı).",
+    "Program tam yerleşmediğinde motor hangi seçmeli dersler bölünürse tamamlanacağını bulur, dersleri ve yeni saatlerini gösterip onay ister. Onaylamadığınız hiçbir ders bölünmez.",
+    "Aynı bölme önerisi AI analiz penceresinde de öneri olarak çıkar; önizlenebilir, uygulanabilir ve geri alınabilir.",
+    "Program eksik kaldığında 30 saniye işlem yapılmazsa onarım kendiliğinden başlar. \"Şimdi Değil\" veya \"Otomatik Onarımı Durdur\" ile durdurulabilir."
   ]
 }
