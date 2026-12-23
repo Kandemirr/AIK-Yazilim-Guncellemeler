@@ -1,13 +1,13 @@
 {
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.24",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.24/AIK_Yazilim_DersDagitim_Setup_2.0.24.exe",
-  "sha256": "0DEA39286466A0AFB9D0D04A4A5DAF901AB571566AAE850A96A961A0211F7691",
-  "sizeBytes": 68588066,
+  "version": "2.0.25",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.25/AIK_Yazilim_DersDagitim_Setup_2.0.25.exe",
+  "sha256": "AD21BB283F24E1AB72C4F6379255462B5E21A0F2AD0B5687938545451B033EBF",
+  "sizeBytes": 68696507,
   "notes": [
-    "Değişiklikleri Geri Al: Değişiklikleri İncele ve Karnı Yarık Azalt pencerelerinden, program son değişiklikten önceki hâline döndürülebilir. Geri alınan değişiklik yeniden uygulanabilir.",
-    "Karnı Yarık Azalt penceresi, Programa Uygula dendikten sonra açık kalır; sonuç görülüp geri alınabilir veya aramaya devam edilebilir.",
-    "Değişiklikleri İncele tablosunda uzun ders ve öğretmen adları kesilmeden görünür; satırlar yazıya göre yükselir.",
-    "Boşlukları daha önce azaltılmış programlarda arama iyileştirildi."
+    "Kelebek Sınav: sol menüden açılan yeni pencere, aynı saatte sınava giren öğrencileri salonlara karışık dağıtır; yan yana ve ön arka oturanların farklı sınav çözmesini sağlar.",
+    "Öğrenciler e-Okul sınıf listelerinden (Excel) aktarılır; salon düzeni, A/B kitapçığı, ön sıra ve sabit salon seçenekleri vardır. Öğrencilerin yerleri elle değiştirilebilir.",
+    "Gözetmenler ders programına göre önerilir. Sınıf listeleri, oturma planları, yoklama listeleri, gözetmen çizelgesi ve soru kâğıdı sayıları PDF ve Excel olarak hazırlanır.",
+    "Öğrenci bilgileri yalnızca bu bilgisayarda tutulur, bulut yedeğine girmez."
   ]
 }
