@@ -1,15 +1,12 @@
 {
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.27",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.27/AIK_Yazilim_DersDagitim_Setup_2.0.27.exe",
-  "sha256": "AA601431BD00B1386ECEC967B61A2F432DA1F2F8F2974EF27CD8A46F5C0B3E59",
-  "sizeBytes": 69720508,
+  "version": "2.0.28",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.28/AIK_Yazilim_DersDagitim_Setup_2.0.28.exe",
+  "sha256": "EF0DAD118BC2D9AB441A1FEA7B040D4F277C61BE58E9BE8F8818C114A0BA23A6",
+  "sizeBytes": 69729444,
   "notes": [
-    "Kelebek Sınav: sınav kâğıdı PDF, Word veya resim olarak yüklenir ve istenirse her öğrenciye özel çıkar. Kâğıtta öğrencinin adı soyadı, sınıfı, okul numarası, sınav salonu ve sıra numarası yazar; her salonun kâğıtları sıra numarasına göre dizilir.",
-    "Öğrenci fotoğrafları klasörden toplu aktarılır. Dosya adında okul numarası ya da okul numarası ile ad soyad bulunması yeterlidir. JPG, PNG, BMP (Paint), GIF ve TIFF desteklenir; fotoğraf vesikalık oranında kendiliğinden kırpılır.",
-    "Salon oturma planı istenirse fotoğraflı basılır.",
-    "Sınav giriş belgeleri eklendi: bir sayfada 8 belge, salona veya sınıfa göre dizili, istenirse fotoğraflı.",
-    "E-Kontrol 1.4.49 ve üzerinde salonun oturma planı sınav başlayınca veya seçilen saatte o salondaki tahtada açılır.",
-    "Fotoğraflar ve sınav kâğıtları yalnızca bu bilgisayarda tutulur, bulut yedeğine girmez."
+    "Kelebek Sınav: öğrenci fotoğrafları Excel dosyasından da aktarılır. e-Okul'daki fotoğraf sayfasını kopyalayıp Excel'e yapıştırmanız yeterlidir; fotoğraflar okul numarası ve ada göre öğrencilere yerleşir ve kendiliğinden kırpılır.",
+    "Öğrenciler ekranına \"Excel dosyası nasıl hazırlanır?\" düğmesi eklendi; e-Okul adımlarını sırayla gösterir. Aynı anlatım kullanım kılavuzunda da vardır.",
+    "Numarası ile adı tutmayan fotoğraf alınmaz ve bildirilir. Birden çok öğrencide aynı olan \"fotoğraf yok\" çizimi atlanır."
   ]
 }
