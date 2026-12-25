@@ -1,12 +1,13 @@
 {
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.28",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.28/AIK_Yazilim_DersDagitim_Setup_2.0.28.exe",
-  "sha256": "EF0DAD118BC2D9AB441A1FEA7B040D4F277C61BE58E9BE8F8818C114A0BA23A6",
-  "sizeBytes": 69729444,
+  "version": "2.0.29",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.29/AIK_Yazilim_DersDagitim_Setup_2.0.29.exe",
+  "sha256": "305708E5600A4E78E9AC371DBD52F3F9CCA2D5DB2F0DEDA125A6B44C53ECD92D",
+  "sizeBytes": 73510795,
   "notes": [
-    "Kelebek Sınav: öğrenci fotoğrafları Excel dosyasından da aktarılır. e-Okul'daki fotoğraf sayfasını kopyalayıp Excel'e yapıştırmanız yeterlidir; fotoğraflar okul numarası ve ada göre öğrencilere yerleşir ve kendiliğinden kırpılır.",
-    "Öğrenciler ekranına \"Excel dosyası nasıl hazırlanır?\" düğmesi eklendi; e-Okul adımlarını sırayla gösterir. Aynı anlatım kullanım kılavuzunda da vardır.",
-    "Numarası ile adı tutmayan fotoğraf alınmaz ve bildirilir. Birden çok öğrencide aynı olan \"fotoğraf yok\" çizimi atlanır."
+    "Kelebek Sınav: Yüklenen sınav kâğıdının yanına Düzenle düğmesi eklendi. Kâğıt, öğrenci bilgileri eklenmiş ve basılacak hâliyle açılır; bilgi kutusu fareyle taşınır, boyutlandırılır, kâğıt küçültülüp kaydırılır.",
+    "Kâğıda yeni yazı veya öğrencinin adı, salonu, sırası gibi alanlar eklenebilir; yanlış bir yazı beyaz alanla kapatılıp üstüne doğrusu yazılabilir. Yerleşim, oturumun öbür kâğıtlarına da uygulanabilir.",
+    "Öğrenciler bölümündeki düğmeler gruplandı: e-Okul Listesi Aktar, Öğrenci Ekle, Fotoğraflar ve Sil. Küçük pencerede üst üste gelmezler.",
+    "Sınavlar bölümünde kullanılacak salonlar için Tüm Salonları Seç ve Seçimi Kaldır düğmeleri eklendi."
   ]
 }
