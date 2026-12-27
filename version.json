@@ -1,13 +1,13 @@
 {
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.29",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.29/AIK_Yazilim_DersDagitim_Setup_2.0.29.exe",
-  "sha256": "305708E5600A4E78E9AC371DBD52F3F9CCA2D5DB2F0DEDA125A6B44C53ECD92D",
-  "sizeBytes": 73510795,
+  "version": "2.0.30",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.30/AIK_Yazilim_DersDagitim_Setup_2.0.30.exe",
+  "sha256": "0878812775E668B7933F1C4494DF1453F4720FA5431CF114DEAC6101A1E782AF",
+  "sizeBytes": 73506242,
   "notes": [
-    "Kelebek Sınav: Yüklenen sınav kâğıdının yanına Düzenle düğmesi eklendi. Kâğıt, öğrenci bilgileri eklenmiş ve basılacak hâliyle açılır; bilgi kutusu fareyle taşınır, boyutlandırılır, kâğıt küçültülüp kaydırılır.",
-    "Kâğıda yeni yazı veya öğrencinin adı, salonu, sırası gibi alanlar eklenebilir; yanlış bir yazı beyaz alanla kapatılıp üstüne doğrusu yazılabilir. Yerleşim, oturumun öbür kâğıtlarına da uygulanabilir.",
-    "Öğrenciler bölümündeki düğmeler gruplandı: e-Okul Listesi Aktar, Öğrenci Ekle, Fotoğraflar ve Sil. Küçük pencerede üst üste gelmezler.",
-    "Sınavlar bölümünde kullanılacak salonlar için Tüm Salonları Seç ve Seçimi Kaldır düğmeleri eklendi."
+    "Karnı Yarık: Artık yalnız seçili öğretmenlerin ders arası boşlukları azaltılabilir. Günde ardarda 3 veya daha fazla boş saati olan öğretmenler listede baştan işaretli gelir; dilediğiniz öğretmeni işaretleyip yalnız onları iyileştirebilirsiniz. İşaretsiz öğretmenlerin boşluğu hiçbir adımda artırılmaz.",
+    "Ders Karşılama: Oluşturulan plandaki görevlendirme artık 'Değiştir' düğmesiyle elle değiştirilebilir (başka öğretmene atama veya boşta bırakma); yapılan düzeltme Öğretmen Ders Yükleri tablosuna anında yansır.",
+    "Ders Karşılama: Yerine bakacak öğretmenin haftalık 30 saat sınırı, kendisinin de raporlu olduğu günler düşülerek hesaplanıyor; böylece uygun öğretmenler yanlışlıkla elenmiyor.",
+    "Yeni 'Aylık Raporlu Öğretmenler' sekmesi: Seçili ayda raporlu olan öğretmenleri ve hangi okul günlerinde raporlu olduklarını (hafta sonları sayılmadan) listeler."
   ]
 }
