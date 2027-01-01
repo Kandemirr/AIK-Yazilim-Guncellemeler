@@ -1,15 +1,13 @@
 {
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.31",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.31/AIK_Yazilim_DersDagitim_Setup_2.0.31.exe",
-  "sha256": "7ECCFBFC11FF505500DE5F252366C501B87D8F18D93233375DCFC99EF22D4D1A",
-  "sizeBytes": 73528311,
+  "version": "2.0.32",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.32/AIK_Yazilim_DersDagitim_Setup_2.0.32.exe",
+  "sha256": "078B66EA3372E8AE562699883B1FACFEC0CA690BE75D9081C0B5FBAA040056CC",
+  "sizeBytes": 73513371,
   "notes": [
-    "**Öğretmene özel günlük ders sınırı:** Bir öğretmenin bir günde en fazla kaç derse gireceği artık girilebilir. Ayar; Öğretmenler bölümünde, öğretmen adına tıklayınca açılan pencerede ve program oluşturma ekranında \"Ders arası en fazla\" ayarından önce yer alır. Boş bırakılırsa sınır yoktur; iki vardiyanın toplamı ve rehberlik sayılır.",
-    "**Yoğunluk tablosu:** Okul bilgilerindeki öğretim şekline göre açılır.",
-    "**Masal ve Destanlarımız:** 8. sınıflar için 2 ders saati olarak eklendi; 5, 6 ve 7. sınıflarda 1 ders saatidir. Mevcut ders atamaları değişmez.",
-    "**Otomatik yedekleme:** Varsayılan olarak günlük açıktır. Lisans veya internet yoksa yedek bilgisayara alınır. İstemeyenler Hesap ve Yedekleme bölümünden \"Kapalı\" seçip kaydedebilir.",
-    "**Yedek güvenliği:** Yedek alınmadan hemen önce yapılan değişiklikler de artık yedeğe girer.",
-    "Tüm 29 sürüm doğrulaması geçti."
+    "**En az sayıda ders bölme önerisi:** Program tam yerleşmediğinde en az hangi dersin bölünmesi gerektiği bulunur ve onayınıza sunulur. Önce seçmeliler denenir; yetmiyorsa zorunlu bir ders de önerilebilir. Onaylamadığınız hiçbir ders bölünmez.",
+    "**Gerçek neden baştan söylenir:** Öğretmenin ikili dersleri açık günlerine sığmıyorsa Ön Kontrol ve AI Analiz bunu hesabıyla gösterir. Örnek: \"13 ikili dersi var, açık 4 gününe en çok 12 ikili ders sığar.\"",
+    "**Zorunlu ders onayı:** Onaylanan zorunlu dersin dağıtımı yalnızca o sınıfta 1+1 olur. AI Analiz penceresindeki geri alma bunu da eski haline getirir.",
+    "Tüm 30 sürüm doğrulaması geçti."
   ]
 }
