@@ -1,13 +1,15 @@
 {
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.32",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.32/AIK_Yazilim_DersDagitim_Setup_2.0.32.exe",
-  "sha256": "078B66EA3372E8AE562699883B1FACFEC0CA690BE75D9081C0B5FBAA040056CC",
-  "sizeBytes": 73513371,
+  "version": "2.0.33",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.33/AIK_Yazilim_DersDagitim_Setup_2.0.33.exe",
+  "sha256": "A503FE49C742BB392976248EE0BE3BD385D5ADE28CDB3C969CEED37B4BC699F7",
+  "sizeBytes": 73536168,
   "notes": [
-    "**En az sayıda ders bölme önerisi:** Program tam yerleşmediğinde en az hangi dersin bölünmesi gerektiği bulunur ve onayınıza sunulur. Önce seçmeliler denenir; yetmiyorsa zorunlu bir ders de önerilebilir. Onaylamadığınız hiçbir ders bölünmez.",
-    "**Gerçek neden baştan söylenir:** Öğretmenin ikili dersleri açık günlerine sığmıyorsa Ön Kontrol ve AI Analiz bunu hesabıyla gösterir. Örnek: \"13 ikili dersi var, açık 4 gününe en çok 12 ikili ders sığar.\"",
-    "**Zorunlu ders onayı:** Onaylanan zorunlu dersin dağıtımı yalnızca o sınıfta 1+1 olur. AI Analiz penceresindeki geri alma bunu da eski haline getirir.",
-    "Tüm 30 sürüm doğrulaması geçti."
+    "**Excel'de kısa ders adları:** Çev, Çevre, TDB, Temel Din, Teknoloji, Teknoloji Tasarım gibi kısa ya da eksik yazılan dersler tanınır. Virgülle yan yana yazılan dersler ayrı ayrı okunur.",
+    "**Zorunlu mu, seçmeli mi:** Dersin türü ders tanımlarından bulunur. Yanlış sütuna yazılan ders de doğru türüyle atanır ve aktarım sonunda bildirilir.",
+    "**Emin olunmayan ad atanmaz:** Birden fazla derse benzeyen adlar olası karşılıklarıyla listelenir. Böyle bir sınıfın mevcut seçmelileri silinmez.",
+    "**Yerleşmeyen derslere sağ tık:** Program tablosunun yanındaki listede dersin öğretmeni ve dağıtımı görünür. Sağ tıklayınca dağıtım şekli ve öğretmen değiştirilebilir, öğretmenin programı açılabilir.",
+    "**Başlamadan önce uyarı:** Program bu haliyle tam yerleşmeyecekse nedeni oluşturma başlamadan gösterilir ve devam edilip edilmeyeceği sorulur.",
+    "Tüm 31 sürüm doğrulaması geçti."
   ]
 }
