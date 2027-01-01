@@ -1,14 +1,14 @@
 {
   "product": "AİK Yazılım Ders Dağıtım Programı",
-  "version": "2.0.34",
-  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.34/AIK_Yazilim_DersDagitim_Setup_2.0.34.exe",
-  "sha256": "70D928E7BEC26E66BCC34C0B5B67152C2C5EC1D4417FC9F5F9C39817C33A8128",
-  "sizeBytes": 73540860,
+  "version": "2.0.35",
+  "downloadUrl": "https://github.com/Kandemirr/AIK-Yazilim-Guncellemeler/releases/download/v2.0.35/AIK_Yazilim_DersDagitim_Setup_2.0.35.exe",
+  "sha256": "0C657E083D00C048ABB250FBA96F0EE8AB1F031B0F11E4F78F4582443365FD33",
+  "sizeBytes": 73520868,
   "notes": [
-    "**Ön Kontrol düzeltmesi:** Haftası taşan bir sınıf artık birden fazla sınıf gibi sayılmaz; yanlış \"öğretmen yetersizliği\" satırları çıkmaz. Bunun yerine hangi sınıfta kaç saat fazla olduğu ve o sınıfın seçmelileri yazılır.",
-    "**Excel aktarımında erken uyarı:** Haftaya sığmayan sınıflar aktarım biter bitmez bildirilir.",
-    "**Excel'de ders saati:** Ders adının yanına saat yazılabilir (Afet Bilinci 1 saat ya da Afet Bilinci (1)).",
-    "**Eğik çizgiyle yazılan dersler:** \"Afet Bilinci / Çevre Eğitimi\" iki ayrı ders olarak okunur.",
-    "Tüm 32 sürüm doğrulaması geçti."
+    "**Karnı Yarık Azalt** önce iki ders arasındaki 3, 4, 5 saatlik uzun araları azaltır. 0, 1 ve 2 saatlik aralar hiçbir öğretmende 3 saate veya üstüne çıkarılmaz.",
+    "Öğretmene bir günde yalnız 1 veya 2 ders düşmesi önlenmeye çalışılır. Sıfırdan oluşturulan eksiksiz programın sonunda 20 saniyelik bir düzenleme yapılır; Karnı Yarık Azalt da bu günleri azaltır.",
+    "Kaçınılamayan 1-2 derslik günler, program tamamlanınca öğretmen ve gün adıyla bildirilir; raporda da yer alır.",
+    "**Ön Kontrol** haftası tam dolu sınıfları (35/35) artık uyarı saymaz. Ders saati eksik veya fazla olan sınıflar en üstte, kaç saat düzeltileceğiyle listelenir.",
+    "Tüm 34 sürüm doğrulaması geçti."
   ]
 }
